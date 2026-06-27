@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CODING KITA Undangan Digital & Jasa Coding ucapan dll </title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary-color: #d4af37; /* Warna emas */
+            --dark-color: #2c3e50;
+            --light-color: #f9f9f9;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: var(--light-color);
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Header / Hero Section */
+        header {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=1200') no-repeat center center/cover;
+            height: 60vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 20px;
+        }
+
+        header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            margin-bottom: 10px;
+            color: var(--primary-color);
+        }
+
+        header p {
+            font-size: 1.2rem;
+            max-width: 600px;
+        }
+
+        /* Container Utama */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            margin-bottom: 40px;
+            position: relative;
+            color: var(--dark-color);
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 3px;
+            background-color: var(--primary-color);
+            margin: 10px auto 0;
+        }
+
+        /* Grid Template */
+        .template-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 60px;
+        }
+
+        .template-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .template-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .template-img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-bottom: 3px solid var(--primary-color);
+        }
+
+        .template-info {
+            padding: 20px;
+        }
+
+        .template-info h3 {
+            margin-bottom: 10px;
+            color: var(--dark-color);
+        }
+
+        .price {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: #e74c3c;
+            margin-bottom: 15px;
+        }
+
+        .btn-group {
+            display: flex;
+            gap: 10px;
+        }
+
+        .btn {
+            flex: 1;
+            padding: 10px;
+            text-align: center;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: 0.3s;
+        }
+
+        .btn-preview {
+            background-color: transparent;
+            color: var(--dark-color);
+            border: 2px solid var(--dark-color);
+        }
+
+        .btn-preview:hover {
+            background-color: var(--dark-color);
+            color: white;
+        }
+
+        .btn-order {
+            background-color: #25D366; /* Warna WA */
+            color: white;
+            border: 2px solid #25D366;
+        }
+
+        .btn-order:hover {
+            background-color: #128C7E;
+            border-color: #128C7E;
+        }
+
+        /* Footer / Kontak */
+        footer {
+            background-color: var(--dark-color);
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+            margin-top: 40px;
+        }
+
+        footer p {
+            margin-bottom: 15px;
+        }
+
+        .wa-floating {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #25D366;
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 30px;
+            box-shadow: 2px 2px 10px rgba(0,0,0,0.3);
+            z-index: 1000;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>CODING Undangan & ucapan,kado digital </h1>
+        <p>Jasa pembuatan web ucapan, undangan pernikahan, ulang tahun, dan event lainnya. Cepat, murah, dan custom sesuai keinginan Anda! 
+
+        BISA DI GANTI FOTO,VD,LOGO,LAGU,TEXT DAN PASTINYA SESUAI REQUST INI HANYA CONTOH SAJAH</p>
+    </header>
+
+    <div class="container">
+        <h2 class="section-title">Pilihan Template yang tersedia dan bisa Request yaa</h2>
+        
+        <div class="template-grid">
+            
+            <div class="template-card">
+                <img src="weding1.png" alt="Template UNDANGAN 1 SEMUA TEMPLATE BISA SESUAI Request" class="template-img">
+                <div class="template-info">
+                    <h3>template undangan digital 1 SEMUA FOTO DAN TEXT BISA DI GANTI SESUAI REQUST</h3>
+                    <div class="price">Rp 50k</div>
+                    <div class="btn-group">
+                        <a href="https://berjasmed-dot.github.io/undangan-pernikahan-ahmad-atihra/" target="_blank" class="btn btn-preview">LIHAT CONTOH</a>
+                        <a href="https://wa.me/12494440992?text=Halo,%20saya%20tertarik%20dengan%20Template%20weding%20satu" target="_blank" class="btn btn-order"><i class="fab fa-whatsapp"></i> Pesan</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="template-card">
+                <img src="WEDINGSUNDA.png" alt="Template 2" class="template-img">
+                <div class="template-info">
+                    <h3>Template UNDANGAN DIGITAL BAHASA SUNDA LAGU FOTO BISA DI GANTI SESUAI REQUST</h3>
+                    <div class="price">Rp 50k</div>
+                    <div class="btn-group">
+                        <a href="https://berjasmed-dot.github.io/CONTOH-UNDANGAN-NIKAH/" target="_blank" class="btn btn-preview">LIHAT CONTOH</a>
+                        <a href="https://wa.me/12494440992?text=Halo,%20saya%20tertarik%20dengan%20Template%20undangan%20bahsa sunda" target="_blank" class="btn btn-order"><i class="fab fa-whatsapp"></i> Pesan</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="template-card">
+                <img src="guru.png" alt="Template 3" class="template-img">
+                <div class="template-info">
+                    <h3>Template UCAPAN TERIMA KASIH KE GURU FOTO,LAGU TEXT BISA DI GANTI SESUAI REQUST</h3>
+                    <div class="price">Rp 35k</div>
+                    <div class="btn-group">
+                        <a href="https://berjasmed-dot.github.io/contoh-ucapan-ke-guru/" target="_blank" class="btn btn-preview">LIHAT CONTOH</a>
+                        <a href="https://wa.me/12494440992?text=Halo,%20saya%20tertarik%20dengan%20Template%20ucapan%20terima kasih ke guru" target="_blank" class="btn btn-order"><i class="fab fa-whatsapp"></i> Pesan</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="template-card">
+                <img src="MAAP.png" alt="Template 4" class="template-img">
+                <div class="template-info">
+                    <h3>Template PERMINTAAN MAAP KE PASANGAN,TEMEN,HTS KATA" DAN LAGU BISA DI GANTI REQUST</h3>
+                    <div class="price">Rp 35K</div>
+                    <div class="btn-group">
+                        <a href="https://berjasmed-dot.github.io/di-buka-ya-sayang/" target="_blank" class="btn btn-preview">LIHAT CONTOH</a>
+                        <a href="https://wa.me/12494440992?text=Halo,%20saya%20tertarik%20dengan%20Template%20Dark%20Luxury" target="_blank" class="btn btn-order"><i class="fab fa-whatsapp"></i> Pesan</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="template-card">
+                <img src="hbd1.png" alt="Template 5" class="template-img">
+                <div class="template-info">
+                    <h3>Template ULANG TAHUN,UCAPAN SELAMAT FOTO,TEXT DAN LAGU BISA DI GANTI SESUAI REQUST</h3>
+                    <div class="price">Rp 35K</div>
+                    <div class="btn-group">
+                        <a href="https://berjasmed-dot.github.io/ucapan-bucin-/" target="_blank" class="btn btn-preview">LIHAT CONTOH</a>
+                        <a href="https://wa.me/12494440992?text=Halo,%20saya%20tertarik%20dengan%20Template%20ULANG TAHUN DAN%20UCAPAN SELAMAT" target="_blank" class="btn btn-order"><i class="fab fa-whatsapp"></i> Pesan</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="template-card">
+                <img src="fresh1.png" alt="Template 6" class="template-img">
+                <div class="btn-info">
+                    <h3>fresh flower lucu buat pacar kalian text kata kata lagu bisa di ganti LUCU ANIMASI BUNGA DAN FOTO PACAR KALIAN</h3>
+                    <div class="price">Rp 20k</div>
+                    <div class="btn-group">
+                        <a href="https://berjasmed-dot.github.io/bunga-untuk-kamu-contoh/" target="_blank" class="btn btn-preview"> 
+
+                        LIHAT CONTOH</a>
+                        <a href="https://wa.me/12494440992?text=Halo,%20saya%20tertarik%20dengan%20Template%20FRESH FLOWER%20Custom" target="_blank" class="btn btn-order"><i class="fab fa-whatsapp"></i> PESAN</a>
+                    </div>
+                </div>
+            </div>
+
+           <div class="template-card">
+                <img src="hbdsurat.png" alt="Template hbd surat full ANIMASI" class="template-img">
+                <div class="btn-info">
+                    <h3>TEMPLATE LUCU HBD FOTO/LAGU/TEXT UCAPAN LUCU FULL ANIMASI DAN KEJUTAN KECIL KECILAN</h3>
+                    <div class="price">Rp 25k</div>
+                    <div class="btn-group">
+                        <a href="https://berjasmed-dot.github.io/hbd-sayangkuhh-contoh-template/" target="_blank" class="btn btn-preview"> 
+
+                        LIHAT CONTOH</a>
+                        <a href="https://wa.me/12494440992?text=Halo,%20saya%20tertarik%20dengan%20Template%20LUCU HBD%20Custom SURAT" target="_blank" class="btn btn-order"><i class="fab fa-whatsapp"></i> PESAN</a>
+                    </div>
+                </div>
+            </div>
+
+             <div class="template-card">
+                <img src="BRJASMED.ID.jpeg" alt="Template 8" class="template-img">
+                <div class="template-info">
+                    <h3>COBA TEMPLATE KLIK (LIHAT CONTOH) TANYA? REQUST? PESAN? KLIK(PESAN)</h3>
+                    <div class="price">Rp 0</div>
+                    <div class="btn-group">
+                        <a href="//wa.me/12494440992?text=Halo,%20saya%20tertarik%20dengan%20coding%20kita/" target="_blank" class="btn btn-preview"> TERSEDIA</a>
+                        <a href="https://wa.me/12494440992?text=Halo,%20saya%20tertarik%20dengan%20coding%20kita" target="_blank" class="btn btn-order"><i class="fab fa-whatsapp"></i> tanya</a>
+                    </div>
+                </div>
+            </div>
+
+             <div class="template-card">
+                <img src="BRJASMED.ID.jpeg" alt="Template 9" class="template-img">
+                <div class="template-info">
+                    <h3>COBA TEMPLATE KLIK (LIHAT CONTOH) TANYA? REQUST? PESAN? KLIK(PESAN)</h3>
+                    <div class="price">Rp 0</div>
+                    <div class="btn-group">
+                        <a href="//wa.me/12494440992?text=Halo,%20saya%20tertarik%20dengan%20coding%20kita/" target="_blank" class="btn btn-preview"> TERSEDIA</a>
+                        <a href="https://wa.me/12494440992?text=Halo,%20saya%20tertarik%20dengan%20coding%20kita" target="_blank" class="btn btn-order"><i class="fab fa-whatsapp"></i> tanya</a>
+                    </div>
+                </div>
+            </div>
+
+             <div class="template-card">
+                <img src="BRJASMED.ID.jpeg" alt="Template 10" class="template-img">
+                <div class="template-info">
+                    <h3>COBA TEMPLATE KLIK (LIHAT CONTOH) TANYA? REQUST? PESAN? KLIK(PESAN)</h3>
+                    <div class="price">Rp 0</div>
+                    <div class="btn-group">
+                        <a href="//wa.me/12494440992?text=Halo,%20saya%20tertarik%20dengan%20coding%20kita/" target="_blank" class="btn btn-preview"> TERSEDIA</a>
+                        <a href="https://wa.me/12494440992?text=Halo,%20saya%20tertarik%20dengan%20coding%20kita" target="_blank" class="btn btn-order"><i class="fab fa-whatsapp"></i> tanya</a>
+                    </div>
+                </div>
+            </div>
+
+             <div class="template-card">
+                <img src="BRJASMED.ID.jpeg" alt="Template 11" class="template-img">
+                <div class="template-info">
+                    <h3>COBA TEMPLATE KLIK (LIHAT CONTOH) TANYA? REQUST? PESAN? KLIK(PESAN)</h3>
+                    <div class="price">Rp 0</div>
+                    <div class="btn-group">
+                        <a href="//wa.me/12494440992?text=Halo,%20saya%20tertarik%20dengan%20coding%20kita/" target="_blank" class="btn btn-preview"> TERSEDIA</a>
+                        <a href="https://wa.me/12494440992?text=Halo,%20saya%20tertarik%20dengan%20coding%20kita" target="_blank" class="btn btn-order"><i class="fab fa-whatsapp"></i> tanya</a>
+                    </div>
+                </div>
+            </div>
+
+            
+
+        </div>
+    </div>
+
+    <a href="https://wa.me/12494440992?text=Halo,%20saya%20ingin%20tanya-tanya%20tentang%20coding kita%20ucapan dan lainnya" class="wa-floating" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <footer>
+        <p>&copy; 2026 Jasa coding kita Undangan,UCAPAN,KADO, Digital by BRJASMED. All Rights Reserved.</p>
+        <p>Hubungi kami via WhatsApp untuk custom coding sesuai request Anda.</p>
+    </footer>
+
+</body>
+</html>
